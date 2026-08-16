@@ -1,4 +1,4 @@
-# DeutschPro – German Learning Platform
+# Altair Deutsch – German Learning Platform
 
 A comprehensive, fully static Next.js German learning application.
 
