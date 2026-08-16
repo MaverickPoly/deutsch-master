@@ -29,8 +29,9 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <footer className="border-t border-[var(--border)] py-6 text-center text-sm text-[var(--muted)]">
-          <p>DeutschPro – Learn German with static, offline-ready content</p>
+          <p>Altair Deutsch – Learn German with static, offline-ready content</p>
           <p className="mt-1">All data stored on the frontend · No account needed</p>
+          <p className="mt-1">Created with ❤️❤️‍🩹 by Ahmadjon · Hope you enjoy it!</p>
         </footer>
       </body>
     </html>
